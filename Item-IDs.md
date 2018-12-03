@@ -1,4 +1,3 @@
-# Item IDs and names:
 * ITEM#000 - Janitor Keycard
 * ITEM#001 - Scientist Keycard
 * ITEM#002 - Major Scientist Keycard
