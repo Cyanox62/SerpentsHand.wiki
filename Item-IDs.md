@@ -1,5 +1,4 @@
 # Item IDs and names:
-<ID>       <Name>
 * ITEM#000 - Janitor Keycard
 * ITEM#001 - Scientist Keycard
 * ITEM#002 - Major Scientist Keycard
