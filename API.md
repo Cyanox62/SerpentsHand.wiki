@@ -1,3 +1,4 @@
 - **SerpentsHand.SpawnPlayer(Player player)** - Spawns a player as Serpents Hand.
 - **SerpentsHand.SpawnSquad(List<Player> PlayerList)** - Spawns a list of players as Serpents Hand
 - **SerpentsHand.SpawnSquad(int size)** - Spawns a squad of Serpents Hand of a set size at random
+- **SerpentsHand.GetSHPlayers()** - Returns an int list of all playerIDs of current Serpents Hand players.
