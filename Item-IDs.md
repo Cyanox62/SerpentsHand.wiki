@@ -1,30 +1,36 @@
-* ITEM#000 - Janitor Keycard
-* ITEM#001 - Scientist Keycard
-* ITEM#002 - Major Scientist Keycard
-* ITEM#003 - Zone Manager Keycard
-* ITEM#004 - Guard Keycard
-* ITEM#005 - Senior Guard Keycard
-* ITEM#006 - Containment Engineer Keycard
-* ITEM#007 - MTF Lieutenant Keycard
-* ITEM#008 - MTF Commander Keycard
-* ITEM#009 - Facility Manager Keycard
-* ITEM#010 - Chaos Card
-* ITEM#011 - 05 Card
-* ITEM#012 - Radio
-* ITEM#013 - Com15 Pistol
-* ITEM#014 - Medkit
-* ITEM#015 - Flashlight
-* ITEM#016 - MicroHID
-* ITEM#017 - Coin
-* ITEM#018 - Cup
-* ITEM#019 - Weapon Manager Tablet
-* ITEM#020 - Epsilon-11 Standard Rifle
-* ITEM#021 - P-90 
-* ITEM#022 - Epsilon ammo
-* ITEM#023 - MP7
-* ITEM#024 - Logicer
-* ITEM#025 - Grenade
-* ITEM#026 - Flash Grenade
-* ITEM#027 - Detainer
-* ITEM#028 - MP7/Logicer ammo
-* ITEM#029 - Pistol/P90 ammo
+	KeycardJanitor = 0
+	KeycardScientist = 1
+	KeycardScientistMajor = 2
+	KeycardZoneManager = 3
+	KeycardGuard = 4
+	KeycardSeniorGuard = 5
+	KeycardContainmentEngineer = 6
+	KeycardNTFLieutenant = 7
+	KeycardNTFCommander = 8
+	KeycardFacilityManager = 9
+	KeycardChaosInsurgency = 10
+	KeycardO5 = 11
+	Radio = 12
+	GunCOM15 = 13
+	Medkit = 14
+	Flashlight = 15
+	MicroHID = 16
+	SCP500 = 17
+	SCP207 = 18
+	WeaponManagerTablet = 19
+	GunE11SR = 20
+	GunProject90 = 21
+	Ammo556 = 22
+	GunMP7 = 23
+	GunLogicer = 24
+	GrenadeFrag = 25
+	GrenadeFlash = 26
+	Disarmer = 27
+	Ammo762 = 28
+	Ammo9mm = 29
+	GunUSP = 30
+	SCP018 = 31
+	SCP268 = 32
+	Adrenaline = 33
+	Painkillers = 34
+	Coin = 35
